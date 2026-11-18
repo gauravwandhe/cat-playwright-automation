@@ -1,0 +1,12 @@
+node_modules/
+.env
+playwright/.auth/
+reports/html/
+reports/allure-results/
+reports/allure-report/
+reports/test-results/
+test-results/
+playwright-report/
+tests/snapshots/*.actual.png
+tests/snapshots/*.diff.png
+tests/snapshots/*.received.png
